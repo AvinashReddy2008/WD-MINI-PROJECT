@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tasty Treats - Online Restaurant</title>
+
+    <style>
+        /* General Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fffaf3;
+            color: #333;
+        }
+
+        /* Navigation Bar */
+        header {
+            background-color: #292929;
+            padding: 20px 40px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: #ff9f1c;
+            font-size: 28px;
+            font-weight: bold;
+
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 17px;
+            padding: 10px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ff9f1c;
+            border-bottom: 2px solid #ff9f1c;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: #ff9f1c;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        .hero button {
+            padding: 13px 30px;
+            background-color: #292929;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .hero button:hover {
+            background-color: white;
+            color: #292929;
+            transform: scale(1.1);
+        }
+
+        /* About Section */
+        .about {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .about h2 {
+            color: #e67e22;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .about p {
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        /* Food Menu */
+        .menu {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .menu h2 {
+            font-size: 32px;
+            color: #292929;
+            margin-bottom: 30px;
+        }
+
+        .food-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .food-card {
+            background-color: white;
+            width: 230px;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+        }
+
+        .food-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .food-card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .food-card h3 {
+            margin: 12px 0;
+            color: #292929;
+        }
+
+        .food-card p {
+            margin-bottom: 10px;
+        }
+
+        .price {
+            color: #e67e22;
+            font-size: 21px;
+            font-weight: bold;
+        }
+
+        .food-card button {
+            background-color: #ff9f1c;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin-top: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .food-card button:hover {
+            background-color: #292929;
+            transform: scale(1.05);
+        }
+
+        /* Special Offers */
+        .offers {
+            background-color: #292929;
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        .offers h2 {
+            color: #ff9f1c;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .offers p {
+            font-size: 19px;
+        }
+
+        /* Contact Section */
+        .contact {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .contact h2 {
+            color: #e67e22;
+            margin-bottom: 15px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #292929;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        footer p {
+            margin: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+
+        <nav>
+            <div class="logo">🍔 Tasty Treats</div>
+
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#offers">Offers</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <h1>Welcome to Tasty Treats!</h1>
+
+        <p>Delicious Food, Fresh Ingredients and Amazing Taste.</p>
+
+        <button>Explore Our Menu</button>
+
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+
+        <h2>About Our Restaurant</h2>
+
+        <p>
+            Welcome to Tasty Treats, where every meal is special.
+            We serve delicious and fresh food prepared with love.
+            Enjoy your favourite dishes with your family and friends.
+        </p>
+
+    </section>
+
+    <!-- Food Menu Section -->
+    <section class="menu" id="menu">
+
+        <h2>Our Popular Food Menu</h2>
+
+        <div class="food-container">
+
+            <!-- Food 1 -->
+            <div class="food-card">
+
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Cheese Burger">
+
+                <h3>Cheese Burger</h3>
+
+                <p>Fresh and tasty cheese burger.</p>
+
+                <p class="price">₹149</p>
+
+                <button>Order Now</button>
+
+            </div>
+
+            <!-- Food 2 -->
+            <div class="food-card">
+
+                <img src="https://t3.ftcdn.net/jpg/01/33/61/72/360_F_133617244_dWdivRXwoLVzowl1kn3iFP9JGcuNd8n6.jpg"
+                    alt="Pizza">
+
+                <h3>Italian Pizza</h3>
+
+                <p>Delicious pizza with extra cheese.</p>
+
+                <p class="price">₹249</p>
+
+                <button>Order Now</button>
+
+            </div>
+
+            <!-- Food 3 -->
+            <div class="food-card">
+
+                <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=500" alt="Noodles">
+
+                <h3>Veg Noodles</h3>
+
+                <p>Hot and spicy vegetable noodles.</p>
+
+                <p class="price">₹129</p>
+
+                <button>Order Now</button>
+
+            </div>
+
+            <!-- Food 4 -->
+            <div class="food-card">
+
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="Pizza">
+
+                <h3>Special Pizza</h3>
+
+                <p>Loaded with fresh toppings.</p>
+
+                <p class="price">₹299</p>
+
+                <button>Order Now</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Special Offers -->
+    <section class="offers" id="offers">
+
+        <h2>Special Offers!</h2>
+
+        <p>Get 20% OFF on your first order.</p>
+
+        <p>Enjoy delicious food at affordable prices!</p>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+
+        <h2>Contact Us</h2>
+
+        <p>Email: tastytreats@gmail.com</p>
+
+        <p>Phone: +91 9876543210</p>
+
+        <p>Location: Vijayawada, Andhra Pradesh</p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <h3>🍔 Tasty Treats Restaurant</h3>
+
+        <p>Good Food, Good Mood!</p>
+
+        <p>© 2026 Tasty Treats. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+
+</html>
